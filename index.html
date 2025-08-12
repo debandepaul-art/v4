@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rocket League Hub — Accueil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container row">
+    <div class="brand"><div class="badge">RLH</div></div> Rocket League Hub</div>
+    <nav class="nav">
+      <a href="index.html" id="nav-home">Accueil</a>
+      <a href="teams.html" id="nav-teams">Équipes</a>
+      <a href="bracket.html" id="nav-bracket">Bracket</a>
+    </nav>
+  </div>
+</header>
+<script>
+  const path = location.pathname.split('/').pop() || 'index.html';
+  (document.getElementById(path==='index.html'?'nav-home':path==='teams.html'?'nav-teams':'nav-bracket')||{}).classList?.add('active');
+</script>
+
+<main class="container grid" style="margin-top:16px">
+
+  <section class="hero">
+    <h1>Rocket League Hub</h1>
+    <p>Affiches RLCS, équipes, bracket — interface rose 💖 & bleu 💙</p>
+    <div class="pills" style="margin-top:10px">
+      <span class="pill">Rocket League</span>
+      <span class="pill">RLCS</span>
+      <span class="pill">Worlds</span>
+    </div>
+  </section>
+
+  <section class="card p">
+    <h2 class="sec-title">Matchs à l’affiche</h2>
+    <div id="featured" class="featured"></div>
+  </section>
+
+  <section class="card p">
+    <h2 class="sec-title">Équipes du moment</h2>
+    <div id="home-teams" class="grid"></div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">© 2025 Rocket League Hub — démo statique.</div>
+</footer>
+<nav class="bottom-nav">
+  <a href="index.html" id="b-home">Home</a>
+  <a href="teams.html" id="b-teams">Équipes</a>
+  <a href="bracket.html" id="b-bracket">Bracket</a>
+</nav>
+<script>
+  const p = location.pathname.split('/').pop() || 'index.html';
+  const map={'index.html':'b-home','teams.html':'b-teams','bracket.html':'b-bracket'};
+  const el = document.getElementById(map[p]); if(el) el.classList.add('active');
+</script>
+
+<script src="app.js"></script>
+<script>
+  loadFeatured();
+  loadTeamsPreview();
+</script>
+</body>
+</html>

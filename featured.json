@@ -1,0 +1,23 @@
+[
+  {
+    "a": "GM",
+    "b": "BDS",
+    "label": "Affiche RLCS — GM vs BDS",
+    "tag": "RLCS",
+    "when": "Affiche historique"
+  },
+  {
+    "a": "KC",
+    "b": "FAL",
+    "label": "Affiche RLCS — KC vs Falcons",
+    "tag": "RLCS",
+    "when": "Affiche historique"
+  },
+  {
+    "a": "FUR",
+    "b": "DIG",
+    "label": "Affiche RLCS — FURIA vs Dignitas",
+    "tag": "RLCS",
+    "when": "Affiche historique"
+  }
+]

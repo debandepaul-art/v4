@@ -1,0 +1,92 @@
+[
+  {
+    "id": "GM",
+    "name": "Gentle Mates",
+    "logo": "assets/logos/GM.svg",
+    "bio": "Organisation française fondée en 2023 (Squeezie, Gotaga, Brawks). Identité média forte, fanbase massive et entrée remarquée sur Rocket League.",
+    "colors": [
+      "#ff3ea5",
+      "#4cc9f0"
+    ]
+  },
+  {
+    "id": "VIT",
+    "name": "Vitality",
+    "logo": "assets/logos/VIT.svg",
+    "bio": "Club français iconique (depuis 2013). ADN compétitif, présence historique sur de nombreux titres et objectif constant de titres RLCS.",
+    "colors": [
+      "#f1c40f",
+      "#0b0f1a"
+    ]
+  },
+  {
+    "id": "KC",
+    "name": "Karmine Corp",
+    "logo": "assets/logos/KC.svg",
+    "bio": "‘Blue Wall’ derrière elle, Karmine Corp incarne la ferveur française : ambition, storytelling et spectacle à chaque match.",
+    "colors": [
+      "#00a3ff",
+      "#0b0f1a"
+    ]
+  },
+  {
+    "id": "BDS",
+    "name": "BDS",
+    "logo": "assets/logos/BDS.svg",
+    "bio": "Structure européenne à la culture de la performance. Exigence, stabilité et résultats au plus haut niveau Rocket League.",
+    "colors": [
+      "#ff66cc",
+      "#1a1f2e"
+    ]
+  },
+  {
+    "id": "FUR",
+    "name": "FURIA",
+    "logo": "assets/logos/FUR.svg",
+    "bio": "Furia apporte le feu brésilien : intensité, agressivité maîtrisée et une scène sud-am forte et fidèle.",
+    "colors": [
+      "#ffffff",
+      "#111827"
+    ]
+  },
+  {
+    "id": "DIG",
+    "name": "Dignitas",
+    "logo": "assets/logos/DIG.svg",
+    "bio": "Pionniers de l’e-sport : Dignitas, c’est l’expérience des grandes scènes et une constance qui traverse les époques.",
+    "colors": [
+      "#ffd400",
+      "#111827"
+    ]
+  },
+  {
+    "id": "FUT",
+    "name": "FUT Esports",
+    "logo": "assets/logos/FUT.svg",
+    "bio": "FUT Esports, la fougue turque en pleine ascension : talent brut, confiance et collectif soudé.",
+    "colors": [
+      "#ff3b3b",
+      "#0b0f1a"
+    ]
+  },
+  {
+    "id": "FAL",
+    "name": "Falcons",
+    "logo": "assets/logos/FAL.svg",
+    "bio": "Falcons, référence de la région MENA : rigueur, régularité et style propre qui dérange toutes les top teams.",
+    "colors": [
+      "#22c55e",
+      "#0b0f1a"
+    ]
+  },
+  {
+    "id": "NRG",
+    "name": "NRG",
+    "logo": "assets/logos/NRG.svg",
+    "bio": "NRG, géant nord-américain : moments iconiques, superstars et une base de fans immense sur Rocket League.",
+    "colors": [
+      "#ffffff",
+      "#111827"
+    ]
+  }
+]

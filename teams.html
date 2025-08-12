@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rocket League Hub — Équipes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container row">
+    <div class="brand"><div class="badge">RLH</div></div> Rocket League Hub</div>
+    <nav class="nav">
+      <a href="index.html" id="nav-home">Accueil</a>
+      <a href="teams.html" id="nav-teams">Équipes</a>
+      <a href="bracket.html" id="nav-bracket">Bracket</a>
+    </nav>
+  </div>
+</header>
+<script>
+  const path = location.pathname.split('/').pop() || 'index.html';
+  (document.getElementById(path==='index.html'?'nav-home':path==='teams.html'?'nav-teams':'nav-bracket')||{}).classList?.add('active');
+</script>
+
+<main class="container grid" style="margin-top:16px">
+  <section class="card p">
+    <h2 class="sec-title">Biographies des équipes</h2>
+    <p class="muted">Logos stylisés + bios dynamiques. Modifie <code>data/teams.json</code> pour les ajuster.</p>
+  </section>
+  <div id="teams-list" class="grid"></div>
+</main>
+
+<footer class="footer">
+  <div class="container">© 2025 Rocket League Hub — démo statique.</div>
+</footer>
+<nav class="bottom-nav">
+  <a href="index.html" id="b-home">Home</a>
+  <a href="teams.html" id="b-teams">Équipes</a>
+  <a href="bracket.html" id="b-bracket">Bracket</a>
+</nav>
+<script>
+  const p = location.pathname.split('/').pop() || 'index.html';
+  const map={'index.html':'b-home','teams.html':'b-teams','bracket.html':'b-bracket'};
+  const el = document.getElementById(map[p]); if(el) el.classList.add('active');
+</script>
+
+<script src="app.js"></script>
+<script>loadTeamsList();</script>
+</body>
+</html>

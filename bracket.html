@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rocket League Hub — Bracket</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container row">
+    <div class="brand"><div class="badge">RLH</div></div> Rocket League Hub</div>
+    <nav class="nav">
+      <a href="index.html" id="nav-home">Accueil</a>
+      <a href="teams.html" id="nav-teams">Équipes</a>
+      <a href="bracket.html" id="nav-bracket">Bracket</a>
+    </nav>
+  </div>
+</header>
+<script>
+  const path = location.pathname.split('/').pop() || 'index.html';
+  (document.getElementById(path==='index.html'?'nav-home':path==='teams.html'?'nav-teams':'nav-bracket')||{}).classList?.add('active');
+</script>
+
+<main class="container" style="margin-top:16px">
+  <section class="card p">
+    <div class="row wrap">
+      <h2 class="sec-title" style="margin-right:auto">Bracket Rocket League (8 équipes)</h2>
+      <button class="btn" onclick="randomizeSeeds()">Tirer au sort les seeds</button>
+    </div>
+    <p class="muted">Choisis <strong>8 équipes</strong> ci-dessous (parmi 9), puis clique sur une équipe dans chaque match pour la faire avancer.</p>
+    <div class="controls">
+      <div id="team-selectors" class="checkbox-grid"></div>
+    </div>
+  </section>
+
+  <section id="bracket" class="bracket"></section>
+</main>
+
+<footer class="footer">
+  <div class="container">© 2025 Rocket League Hub — démo statique.</div>
+</footer>
+<nav class="bottom-nav">
+  <a href="index.html" id="b-home">Home</a>
+  <a href="teams.html" id="b-teams">Équipes</a>
+  <a href="bracket.html" id="b-bracket">Bracket</a>
+</nav>
+<script>
+  const p = location.pathname.split('/').pop() || 'index.html';
+  const map={'index.html':'b-home','teams.html':'b-teams','bracket.html':'b-bracket'};
+  const el = document.getElementById(map[p]); if(el) el.classList.add('active');
+</script>
+
+<script src="app.js"></script>
+<script>
+  initBracketPage();
+</script>
+</body>
+</html>
